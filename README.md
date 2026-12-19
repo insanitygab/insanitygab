@@ -1,4 +1,4 @@
-<img src="banner.svg" alt="Gabep, insanitygab" width="100%">
+<img src="banner_gab.png" alt="Gabep, insanitygab" width="100%">
 
 Projetos e experimentos, publicados aos poucos.
 
